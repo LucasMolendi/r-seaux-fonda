@@ -1,2 +1,2 @@
-# r-seaux-fonda
-cours de réseaux de B1 chez SDV
+# reseaux-fonda
+synthèse du cours fondamentaux de réseaux chez SUP DE VINCI Nantes en B1
